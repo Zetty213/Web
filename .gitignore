@@ -1,3 +1,4 @@
 *.pem
+.env
 src/uploads/*
 !src/uploads/.gitkeep
